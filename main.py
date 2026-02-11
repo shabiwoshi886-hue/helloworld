@@ -1,27 +1,24 @@
-# import cv2
-# import sys
-# import numpy as np
-
-# def main():
-#     print("-" * 30)
-#     print(f"Python 版本: {sys.version.split()[0]}")
-#     print(f"OpenCV 版本: {cv2.__version__}")
-    
-#     # 测试 NumPy (OpenCV 通常会自动安装它)
-#     try:
-#         # 创建一个 100x100 的黑色图像
-#         img = np.zeros((100, 100, 3), dtype=np.uint8)
-#         cv2.imshow("demo",img)
-#         cv2.waitKey()
-#         print("✅ NumPy 配合正常，虚拟图像创建成功。")
-#     except Exception as e:
-#         print(f"❌ 出错: {e}")
-#     print("-" * 30)
-
-# if __name__ == "__main__":
-#     main()
+import cv2
+import sys
+import numpy as np
 import torch
 from ultralytics import YOLO
+
+def main():
+    print("-" * 30)
+    print(f"Python 版本: {sys.version.split()[0]}")
+    print(f"OpenCV 版本: {cv2.__version__}")
+    
+    # 测试 NumPy (OpenCV 通常会自动安装它)
+    try:
+        # 创建一个 100x100 的黑色图像
+        img = np.zeros((100, 100, 3), dtype=np.uint8)
+        cv2.imshow("demo",img)
+        cv2.waitKey()
+        print("✅ NumPy 配合正常，虚拟图像创建成功。")
+    except Exception as e:
+        print(f"❌ 出错: {e}")
+    print("-" * 30)
 
 def check_environment():
     print("-" * 30)
@@ -48,5 +45,10 @@ def check_environment():
     except Exception as e:
         print(f"❌ YOLO 加载失败: {e}")
 
+    
 if __name__ == "__main__":
+    
     check_environment()
+    main()
+
+
